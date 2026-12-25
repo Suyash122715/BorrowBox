@@ -1,0 +1,29 @@
+.details { display: grid; grid-template-columns: 1.1fr 1fr; gap: var(--space-6); align-items: start; padding-top: var(--space-6); }
+.gallery-main { overflow: hidden; border-radius: var(--radius-lg); }
+.thumbs { display: flex; gap: 8px; margin-top: 10px; }
+.thumb { width: 72px; padding: 0; border: 2px solid transparent; border-radius: 10px; overflow: hidden; background: none; cursor: pointer; }
+.thumb.on { border-color: var(--accent); }
+.info { display: grid; gap: var(--space-4); }
+.info-top { display: flex; gap: 8px; }
+.info h1 { font-size: clamp(1.5rem, 3vw, 2rem); }
+.price { font-size: 1.6rem; font-weight: 800; color: var(--primary); }
+.price span { font-size: 1rem; font-weight: 600; color: var(--text-muted); }
+.desc { color: var(--text); white-space: pre-line; }
+.facts { display: grid; gap: 10px; margin: 0; padding: var(--space-4); background: #fff; border: 1px solid var(--border); border-radius: var(--radius); }
+.facts div { display: flex; justify-content: space-between; gap: 12px; font-size: .92rem; }
+.facts dt { color: var(--text-muted); display: flex; align-items: center; gap: 6px; } .facts dd { margin: 0; font-weight: 600; text-align: right; }
+.note { padding: var(--space-4); } .note h2 { font-size: .95rem; display: flex; gap: 6px; align-items: center; margin-bottom: 6px; } .note p { color: var(--text-muted); font-size: .92rem; }
+.owner { display: flex; gap: var(--space-3); align-items: center; padding: var(--space-4); }
+.owner p { color: var(--text-muted); font-size: .85rem; display: flex; align-items: center; gap: 4px; }
+.action { padding: var(--space-4); display: grid; gap: var(--space-3); } .action p { color: var(--text-muted); font-size: .92rem; }
+.action-row { display: flex; gap: 8px; flex-wrap: wrap; }
+@media (max-width: 860px) { .details { grid-template-columns: 1fr; } }
+
+.request-form { display: grid; gap: var(--space-3); } .request-form h2 { font-size: 1.05rem; }
+.range-summary { font-weight: 600; color: var(--primary) !important; font-size: .92rem; }
+.report-link { border: 0; background: none; color: var(--text-muted); font: 600 .82rem var(--font); cursor: pointer; display: inline-flex; gap: 6px; align-items: center; padding: 4px 0; }
+.report-link:hover { color: var(--danger); }
+.report-form { padding: var(--space-4); display: grid; gap: 8px; }
+.report-form select, .report-form textarea { font: inherit; padding: 8px 10px; border: 1px solid var(--border); border-radius: var(--radius-sm); width: 100%; }
+.title-row { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+.owner a:hover strong { color: var(--accent-600); }

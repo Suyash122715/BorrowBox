@@ -1,0 +1,24 @@
+.item-card { overflow: hidden; display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; }
+.item-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+.item-card-media { position: relative; display: block; border-radius: var(--radius) var(--radius) 0 0; overflow: hidden; }
+.item-avail { position: absolute; top: 10px; left: 10px; font-size: .72rem; font-weight: 700; padding: 3px 9px; border-radius: 6px; background: #fff; box-shadow: var(--shadow-sm); }
+.item-avail.on { color: var(--success); }
+.item-avail.off { color: var(--warning); }
+.item-card-body { padding: var(--space-4); display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.item-card-row { display: flex; justify-content: space-between; align-items: center; }
+.item-price { font-weight: 700; color: var(--primary); font-size: .9rem; }
+.item-card h3 { font-size: 1.05rem; }
+.item-meta { color: var(--text-muted); font-size: .85rem; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.item-card-foot { margin-top: auto; padding-top: var(--space-3); display: flex; justify-content: space-between; align-items: center; gap: 8px; border-top: 1px solid var(--border); }
+.item-owner { display: inline-flex; align-items: center; gap: 8px; font-size: .85rem; font-weight: 600; min-width: 0; }
+
+.item-card.list { flex-direction: row; }
+.item-card.list .item-card-media { width: 240px; flex-shrink: 0; border-radius: var(--radius) 0 0 var(--radius); }
+.item-card.list .item-card-media img, .item-card.list .item-card-media a, .item-card.list .item-card-media a > div { height: 100%; aspect-ratio: auto !important; }
+@media (max-width: 560px) { .item-card.list { flex-direction: column; } .item-card.list .item-card-media { width: 100%; border-radius: var(--radius) var(--radius) 0 0; } .item-card.list .item-card-media img, .item-card.list .item-card-media > div { aspect-ratio: 4 / 3 !important; height: auto; } }
+.heart { width: 34px; height: 34px; border-radius: 50%; border: 0; background: #fff; color: var(--text-muted); display: grid; place-items: center; cursor: pointer; box-shadow: var(--shadow-sm); transition: transform .15s, color .15s; }
+.heart:hover { transform: scale(1.08); color: var(--danger); }
+.heart.on { color: var(--danger); }
+.item-card-media .heart { position: absolute; top: 8px; right: 8px; }
+.item-card-media > a { display: block; }
+.item-avail { pointer-events: none; }

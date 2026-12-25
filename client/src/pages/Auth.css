@@ -1,0 +1,20 @@
+.auth-wrap { display: grid; place-items: start center; padding: var(--space-7) var(--space-4); }
+.auth-card { width: 100%; max-width: 420px; padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-4); }
+.auth-card.wide { max-width: 680px; }
+.auth-card h1 { font-size: 1.7rem; }
+.auth-sub { color: var(--text-muted); margin-top: -8px; }
+.auth-alt { text-align: center; color: var(--text-muted); font-size: .92rem; }
+.auth-alt a { color: var(--accent-600); font-weight: 700; }
+.full { width: 100%; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field label { font-weight: 600; font-size: .88rem; color: var(--primary); }
+.field input, .field select, .field textarea { font: inherit; padding: 11px 12px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: #fff; color: var(--text); transition: border-color .15s, box-shadow .15s; width: 100%; }
+.field input:focus, .field select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-50); }
+.field input[aria-invalid='true'], .field select[aria-invalid='true'] { border-color: var(--danger); }
+.field small { color: var(--text-muted); font-size: .78rem; }
+.field-error { color: var(--danger); font-size: .8rem; font-weight: 600; }
+.check { display: flex; align-items: center; gap: 8px; font-size: .88rem; color: var(--text-muted); }
+.avatar-pick { display: flex; align-items: center; gap: var(--space-4); }
+.avatar-pick label { cursor: pointer; }
+@media (max-width: 600px) { .grid-2 { grid-template-columns: 1fr; } .auth-card { padding: var(--space-5) var(--space-4); } }

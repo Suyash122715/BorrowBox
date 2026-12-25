@@ -1,0 +1,10 @@
+.notif { max-width: 720px; padding-top: var(--space-6); }
+.notif-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-4); }
+.notif-head h1 { font-size: 1.8rem; }
+.notif-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.notif-list a { display: flex; align-items: center; gap: 12px; padding: 12px 14px; }
+.notif-list svg { color: var(--text-muted); flex-shrink: 0; }
+.notif-list span { flex: 1; font-size: .92rem; }
+.notif-list time { color: var(--text-muted); font-size: .78rem; white-space: nowrap; }
+.notif-list li.unread { border-left: 4px solid var(--accent); background: #fbfaff; }
+.notif-list li.unread span { font-weight: 700; }

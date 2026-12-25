@@ -1,0 +1,16 @@
+.dash { padding-top: var(--space-6); display: grid; gap: var(--space-6); }
+.dash-head { display: flex; justify-content: space-between; align-items: end; gap: var(--space-4); flex-wrap: wrap; }
+.dash h1 { font-size: 2rem; } .dash h2 { font-size: 1.15rem; margin-bottom: var(--space-3); }
+.my-listings { display: grid; gap: 10px; }
+.my-row { display: flex; align-items: center; gap: var(--space-3); padding: 10px 14px 10px 10px; flex-wrap: wrap; }
+.my-thumb { width: 56px; border-radius: 8px; overflow: hidden; flex-shrink: 0; }
+.my-info { display: grid; flex: 1; min-width: 160px; } .my-info span { color: var(--text-muted); font-size: .85rem; }
+.my-actions { display: flex; gap: 6px; align-items: center; }
+.dash-soon { padding: var(--space-5); } .dash-soon p { color: var(--text-muted); }
+.summary { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-3); }
+.summary-card { padding: var(--space-4); display: grid; gap: 4px; }
+.summary-card strong { font-size: 1.8rem; color: var(--primary); line-height: 1.1; }
+.summary-card > span:last-child { color: var(--text-muted); font-size: .85rem; }
+.req-list { display: grid; gap: 10px; }
+.count-pill { margin-left: 8px; background: var(--accent-50); color: var(--accent-600); font-size: .75rem; padding: 2px 8px; border-radius: 6px; vertical-align: middle; }
+@media (max-width: 800px) { .summary { grid-template-columns: repeat(2, 1fr); } }

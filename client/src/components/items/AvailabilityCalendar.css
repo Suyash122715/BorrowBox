@@ -1,0 +1,16 @@
+.cal { display: grid; gap: 10px; }
+.cal-head { display: flex; justify-content: space-between; align-items: center; }
+.cal-head button { border: 1px solid var(--border); background: #fff; border-radius: 8px; width: 32px; height: 32px; display: grid; place-items: center; cursor: pointer; color: var(--primary); }
+.cal-head button:disabled { opacity: .35; cursor: not-allowed; }
+.cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.cal-wd { text-align: center; font-size: .72rem; font-weight: 700; color: var(--text-muted); padding: 4px 0; }
+.cal-day { aspect-ratio: 1; border: 1px solid transparent; border-radius: 8px; background: #fff; font: 600 .85rem var(--font); color: var(--text); cursor: pointer; }
+.cal-day:hover:not(:disabled) { border-color: var(--accent); }
+.cal-day.today { border-color: var(--border); }
+.cal-day.sel { background: var(--accent-ink); color: #fff; border-color: var(--accent); }
+.cal-day:disabled { background: transparent; color: #b8bacb; cursor: not-allowed; }
+.cal-day.booked:disabled { background: repeating-linear-gradient(45deg, #f1e3e0, #f1e3e0 4px, #fbf3f1 4px, #fbf3f1 8px); color: var(--danger); text-decoration: line-through; }
+.cal-legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: .75rem; color: var(--text-muted); }
+.cal-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.dot { width: 12px; height: 12px; border-radius: 4px; display: inline-block; border: 1px solid var(--border); }
+.dot.sel { background: var(--accent); border-color: var(--accent); } .dot.booked { background: #f1e3e0; } .dot.off { background: #fff; }

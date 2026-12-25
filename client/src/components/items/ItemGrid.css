@@ -1,0 +1,4 @@
+.items-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: var(--space-4); }
+.items-list { display: grid; gap: var(--space-3); }
+.item-skel { overflow: hidden; display: flex; flex-direction: column; }
+.item-skel.list { flex-direction: row; } .item-skel.list > :first-child { width: 240px; flex-shrink: 0; }

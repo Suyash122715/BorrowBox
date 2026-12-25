@@ -1,0 +1,5 @@
+.demo-bar { position: fixed; left: 12px; bottom: 12px; z-index: 200; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; background: var(--primary); color: #fff; padding: 8px 10px; border-radius: 12px; box-shadow: var(--shadow-lg); font: 600 .78rem var(--font); max-width: calc(100vw - 24px); }
+.demo-bar span { padding: 0 6px; opacity: .9; }
+.demo-bar button { border: 1px solid rgba(255,255,255,.3); background: transparent; color: #fff; border-radius: 8px; padding: 5px 10px; font: inherit; cursor: pointer; }
+.demo-bar button.on { background: #fff; color: var(--primary); }
+.demo-bar button:hover:not(.on) { background: rgba(255,255,255,.14); }

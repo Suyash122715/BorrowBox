@@ -1,0 +1,14 @@
+.wanted-page { display: grid; gap: 20px; }
+.wanted-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+.wanted-form { display: grid; gap: 12px; }
+.wanted-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.wanted-form label { display: grid; gap: 6px; font-size: .9rem; font-weight: 600; }
+.wanted-form input, .wanted-form select, .wanted-form textarea { font: inherit; font-weight: 400; padding: 9px 11px; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.wanted-filters { display: flex; gap: 8px; flex-wrap: wrap; }
+.wanted-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+.wanted-card { display: grid; gap: 8px; align-content: start; }
+.wanted-top, .wanted-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.wanted-user { display: inline-flex; align-items: center; gap: 6px; }
+.wanted-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+.wanted-respond { display: flex; gap: 6px; flex-wrap: wrap; width: 100%; }
+.wanted-respond select { flex: 1; min-width: 140px; padding: 6px 8px; border: 1px solid var(--border); border-radius: 8px; font: inherit; }
