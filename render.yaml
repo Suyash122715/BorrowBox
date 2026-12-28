@@ -1,20 +1,27 @@
-# Render Blueprint for the BorrowBox API. Secrets are NOT stored here: set them in the Render dashboard.
+
+# Render Blueprint for BorrowBox API
 services:
   - type: web
     name: borrowbox-api
     runtime: node
+    plan: free
     rootDir: server
     buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /api/health
+
     envVars:
       - key: NODE_ENV
         value: production
+
       - key: JWT_EXPIRES_IN
         value: 7d
+
       - key: MONGODB_URI
-        sync: false        # paste your Atlas connection string in the dashboard
+        sync: false
+
       - key: JWT_SECRET
         generateValue: true
+
       - key: CLIENT_URL
-        sync: false        # your Vercel URL, e.g. https://borrowbox.vercel.app (no trailing slash)
+        sync: false
